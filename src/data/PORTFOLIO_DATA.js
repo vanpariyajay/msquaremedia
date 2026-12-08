@@ -1,0 +1,80 @@
+export const PORTFOLIO_DATA = [
+      {
+        id: 'aurelia-botanicals',
+        title: 'Aurelia Botanicals',
+        category: 'Branding & Identity',
+        industry: 'FMCG & Wellness',
+        metric: '+240% Storefront CVR',
+        summary: 'Complete brand identity architecture, tactile packaging design, and a conversion-engineered Shopify storefront.',
+        image: 'https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&w=900&q=80',
+        fallback: 'https://placehold.co/800x520/141414/EC5200?text=Aurelia+Botanicals',
+        challenge: 'Aurelia had high-efficacy wellness formulations trapped inside generic packaging and a slow mobile store.',
+        strategy: 'We sculpted a refined geometric brand system, shot an editorial botanical concept library, and rebuilt checkout UX with WhatsApp support.',
+        results: ['+240% increase in mobile conversion rate', '3.4x growth in organic branded searches', 'Cohesive packaging suite across 14 SKUs']
+      },
+      {
+        id: 'zaveri-heritage',
+        title: 'Zaveri Heritage Jewels',
+        category: 'Influencer Marketing',
+        industry: 'Jewellery',
+        metric: '2.1M+ Targeted Reach',
+        summary: 'Bridal season influencer ecosystem paired with macro concept shoots and paid partnership whitelisting.',
+        image: 'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=900&q=80',
+        fallback: 'https://placehold.co/800x520/141414/EC5200?text=Zaveri+Heritage',
+        challenge: 'Needed to attract modern millennial brides while preserving four decades of heritage showroom prestige.',
+        strategy: 'Partnered with 24 vetted fashion and bridal creators across Gujarat, produced macro heritage Reels, and ran whitelisted showroom booking ads.',
+        results: ['2.1M+ high-intent regional reach in 45 days', '3.9x lift in showroom bridal appointments', '42% lower acquisition cost via creator whitelisting']
+      },
+      {
+        id: 'skyline-spaces',
+        title: 'Skyline Infra & Spaces',
+        category: 'Video & AI Studio',
+        industry: 'Real Estate',
+        metric: '3.8x Qualified Site Visits',
+        summary: 'Monthly architectural walkthrough Reels, AI concept visualizations, and a high-speed project landing page.',
+        image: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80',
+        fallback: 'https://placehold.co/800x520/141414/EC5200?text=Skyline+Spaces',
+        challenge: 'Static elevation renders were failing to spark emotional urgency among luxury residential buyers.',
+        strategy: 'Engineered 15 high-retention monthly property Reels blending on-site cinematography with AI lifestyle staging and direct WhatsApp inquiry funnels.',
+        results: ['3.8x growth in verified weekend site visits', '61% improvement in video watch-through rate', '48% faster lead-to-walk-in cycle']
+      },
+      {
+        id: 'natraj-agro',
+        title: 'Natraj Agro Exports',
+        category: 'Video & AI Studio',
+        industry: 'FMCG',
+        metric: '310% Organic Reach Lift',
+        summary: 'Festive visual identity calendars, informative content pillars, and creative AI-generated product Reels.',
+        image: 'https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80',
+        fallback: 'https://placehold.co/800x520/141414/EC5200?text=Natraj+Agro',
+        challenge: 'Needed modern, consistent visual authority to stand out across distributors and everyday consumers.',
+        strategy: 'Built a monthly rhythm of culturally resonant festive designs, educational purity graphics, and scroll-stopping AI-synthesized product Reels.',
+        results: ['310% surge in monthly organic profile reach', '4.1x higher share rate on festive campaigns', 'Stronger dealer & retail brand recall']
+      },
+      {
+        id: 'veda-aromas',
+        title: 'Veda Sacred Aromas',
+        category: 'Web & E-Commerce',
+        industry: 'FMCG & Wellness',
+        metric: '4.2x Inquiry-to-Order Rate',
+        summary: 'SEO-engineered digital catalog, bespoke product creative suites, and custom WhatsApp conversational commerce.',
+        image: 'https://images.unsplash.com/photo-1602928321679-560bb453f190?auto=format&fit=crop&w=900&q=80',
+        fallback: 'https://placehold.co/800x520/141414/EC5200?text=Veda+Sacred+Aromas',
+        challenge: 'First-time digital storefront needed to convey spiritual purity while converting visitors without checkout drop-offs.',
+        strategy: 'Designed a calm, fast-loading SEO web catalog with 4 bespoke creatives per flagship product and pre-filled WhatsApp order buttons.',
+        results: ['4.2x higher inquiry-to-order conversion', 'First-page organic rankings for niche product terms', '90%+ WhatsApp buyer response engagement']
+      },
+      {
+        id: 'velvet-courtyard',
+        title: 'The Velvet Courtyard',
+        category: 'Influencer Marketing',
+        industry: 'Hospitality',
+        metric: '94% Weekend Occupancy',
+        summary: 'Curated dining creator tastings, sensory culinary Reels, and meme-led local awareness campaigns.',
+        image: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80',
+        fallback: 'https://placehold.co/800x520/141414/EC5200?text=Velvet+Courtyard',
+        challenge: 'Newly launched fine-dining courtyard needed rapid city-wide buzz and consistent weekday and weekend bookings.',
+        strategy: 'Orchestrated an invite-only creator tasting evening, layered witty city-centric meme campaigns, and deployed culinary close-up Reels.',
+        results: ['94% weekend table occupancy within 60 days', '850K+ hyper-local Instagram views', '3.1x growth in direct table reservations']
+      }
+    ];
